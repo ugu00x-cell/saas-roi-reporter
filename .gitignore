@@ -1,0 +1,41 @@
+# 機密情報
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# 出力PDF・PNG
+output/*.pdf
+output/*.png
+!output/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ログ
+*.log
+logs/
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+.vscode/
+.cursor/
+.idea/
+*.swp
