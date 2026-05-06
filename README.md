@@ -1,5 +1,9 @@
 # saas-roi-reporter
 
+[![Tests](https://github.com/ugu00x-cell/saas-roi-reporter/actions/workflows/python-tests.yml/badge.svg)](https://github.com/ugu00x-cell/saas-roi-reporter/actions/workflows/python-tests.yml)
+[![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 製造業向けSaaSのCS担当が使う、**導入前後のKPI比較レポートを自動生成するCLIツール**です。
 CSV2本（導入前・導入後）を入力するだけで、前後比較グラフ付きの **A4 PDFレポート** が出力されます。
 
